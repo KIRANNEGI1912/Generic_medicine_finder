@@ -1,0 +1,55 @@
+<html>
+    <head>
+        <title>Medicine Finder</title>
+        <meta>
+        <link rel="stylesheet" href="index.css">
+         <script src="index.js" ></script>
+    </head>
+    <body onload="showSection('home')">
+
+    <div class="header">
+    <a href="#" onclick="showSection('home')">HOME</a>
+    <a href="#" onclick="showSection('about')">ABOUT</a>
+    <a href="#" onclick="showSection('contact')">CONTACT US</a>
+  </div>
+
+     
+   <div id="about" style="display:none; padding:20px; background:#f4f4f4; margin:10px 0; border:1px solid #ccc;">
+    <h2>About Me</h2>
+    <p>Hi I’m <strong>KIRAN NEGI</strong>, a passionate web developer and learner.</p>
+    <p>I am a <strong>B.Tech CSE student</strong> at College Of Engineering Roorkee, Uttarakhand.</p>
+    <p>I am currently in my <strong>4th year</strong> of B.Tech.</p>
+    <p>My hometown is in <strong>Pauri Garhwal, Uttarakhand</strong>, and currently I live in <strong>Roorkee, Uttarakhand</strong>.</p>
+  </div>
+
+
+    
+    <div id="contact" style="display:none; padding:20px; background:#eef;">
+    <h2>Contact Me</h2>
+    <p>Email: <a href="mailto:yourname@email.com">myname@email.com</a></p>
+    <p>Phone: +91-XXXXXXXXXX</p>
+  </div>
+
+    <div id="home" >
+        <div class="container">
+        <div id="input">
+        <label for="medicine"> Medicine Name</label>
+        <input type="text" id="medicine"  name="medicine"  oninput="filterProducts(event)">
+        <div id="products"></div>
+        <button>Find Alternatives</button>
+    </div>
+</div>
+        
+        <div id="footer">
+        <div id="text">
+        <h1>Good Morning <p id="name"></p></h1>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+            Quae perspiciatis eius ea, suscipit blanditiis ducimus tempora
+            numquam animi exercitationem ullam neque, iure amet 
+            voluptatem necessitatibus beatae facere harum odit. Minus?</p>
+        </div>
+        <img src="https://content.jdmagicbox.com/comp/lucknow/l9/0522px522.x522.220327203038.d6l9/catalogue/prdhan-mantri-jan-aushadhi-kendra-lucknow-chemists-0fkvatjnq1.jpg" alt="Jan Aushadhi Kendra	">
+        </div>
+
+    </body>
+</html>
